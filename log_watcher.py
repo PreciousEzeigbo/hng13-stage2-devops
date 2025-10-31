@@ -11,6 +11,8 @@ import requests
 from collections import deque
 from datetime import datetime, timedelta
 
+import utils.transport
+import utils.session
 # Configuration from environment variables
 SLACK_WEBHOOK_URL = os.getenv('SLACK_WEBHOOK_URL', '')
 ERROR_RATE_THRESHOLD = float(os.getenv('ERROR_RATE_THRESHOLD', '2.0'))
